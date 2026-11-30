@@ -10,15 +10,16 @@ _logo artwork by: [芋泥雪糕喵](https://www.mihuashi.com/profiles/155732?rol
 
 > 待機中、解決しなければならない作業が多数存在しています。
 
-
-> [!WARNING]
-> Napcat已删库跑路，该项目归档，Sad and Fuck Tencent
-
 | Nuget                                                 | License | Workflow                                                                                                | Name Inspired By                                    | Github                                                                     |
 |-------------------------------------------------------|---------|---------------------------------------------------------------------------------------------------------|-----------------------------------------------------|----------------------------------------------------------------------------|
 | ![nuget](https://img.shields.io/nuget/v/NapPlana.NET) | ![](https://img.shields.io/github/license/stevesensei/NapPlana.NET)   | ![wf](https://img.shields.io/github/actions/workflow/status/stevesensei/NapPlana.NET/publish-nuget.yml) | ![](https://img.shields.io/badge/Blue-Archive-cyan) | ![last](https://img.shields.io/github/last-commit/stevesensei/NapPlana.NET) |
 
 </div>
+
+
+> [!WARNING]
+> 
+> Napcat已删库跑路，该项目归档，Sad and Fuck Tencent
 
 ## 欢迎
 
